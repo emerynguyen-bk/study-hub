@@ -1,0 +1,25 @@
+{
+  "name": "Study Hub — Ôn thi Trắc nghiệm",
+  "short_name": "Study Hub",
+  "description": "Kho file ôn tập tương tác nhiều môn học, chạy toàn màn hình & offline trên iPhone và iPad.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f8fb",
+  "theme_color": "#1d5fd6",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

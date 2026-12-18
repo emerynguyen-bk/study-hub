@@ -1,0 +1,22 @@
+[
+  {
+    "id": "me3001-on-tap-hk261",
+    "code": "ME3001",
+    "title": "HK261 — Kỹ thuật Thủy lực & Khí nén (258 Câu Trắc Ng...",
+    "subtitle": "Tài liệu ôn tập tương tác (ME3001-On-tap-HK261.html)",
+    "exam": "Mở để ôn tập & làm trắc nghiệm",
+    "file": "subjects/ME3001-On-tap-HK261.html",
+    "color": "#1d5fd6",
+    "badge": "258 câu"
+  },
+  {
+    "id": "im1021",
+    "code": "IM1021",
+    "title": "Khởi nghiệp",
+    "subtitle": "10 chương gốc · 413 câu trắc nghiệm · 2 máy tính tài chính",
+    "exam": "Trắc nghiệm 100% · 70 phút · 80 câu",
+    "file": "subjects/On_tap_IM1021.html",
+    "color": "#1d5fd6",
+    "badge": "413 câu"
+  }
+]

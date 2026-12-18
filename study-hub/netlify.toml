@@ -1,0 +1,3 @@
+[build]
+  command = "python3 auto_sync_subjects.py"
+  publish = "."
