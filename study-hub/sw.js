@@ -1,5 +1,6 @@
 // Study Hub Service Worker — Network-First (luôn cập nhật khi có mạng, chạy offline 100% khi mất mạng)
-const CACHE_NAME = 'study-hub-v1';
+const CACHE_PREFIX = self.registration.scope + 'study-hub-';
+const CACHE_NAME = CACHE_PREFIX + 'v1';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -33,7 +34,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
     const keys = await caches.keys();
-    await Promise.all(keys.filter(k => k !== CACHE_NAME).map(k => caches.delete(k)));
+    await Promise.all(keys.filter(k => k.startsWith(CACHE_PREFIX) && k !== CACHE_NAME).map(k => caches.delete(k)));
     await self.clients.claim();
   })());
 });
@@ -53,7 +54,7 @@ self.addEventListener('message', (event) => {
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
-  if (url.origin !== self.location.origin) return;
+  if (!url.href.startsWith(self.registration.scope)) return;
 
   // Network-first: có mạng thì lấy bản mới nhất và cập nhật cache; rớt mạng thì trả từ cache
   event.respondWith((async () => {
