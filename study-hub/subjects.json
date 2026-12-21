@@ -5,7 +5,7 @@
     "title": "HK261 — Kỹ thuật Thủy lực & Khí nén (258 Câu Trắc Ng...",
     "subtitle": "Tài liệu ôn tập tương tác (ME3001-On-tap-HK261.html)",
     "exam": "Mở để ôn tập & làm trắc nghiệm",
-    "file": "subjects/ME3001-On-tap-HK261.html",
+    "file": "subjects/On_tap_ME3001.html",
     "color": "#1d5fd6",
     "badge": "258 câu"
   },
@@ -18,5 +18,15 @@
     "file": "subjects/On_tap_IM1021.html",
     "color": "#1d5fd6",
     "badge": "413 câu"
+  },
+  {
+    "id": "ee3077",
+    "code": "EE3077",
+    "title": "Machine Vision (Thị giác máy)",
+    "subtitle": "11 bài ôn · 573 trang slide và ghi chú",
+    "exam": "6 bộ đề · 3 đề thi thử",
+    "file": "subjects/On_tap_EE3077.html",
+    "color": "#0e8a74",
+    "badge": "394 câu"
   }
 ]
