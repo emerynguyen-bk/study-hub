@@ -20,6 +20,16 @@
     "badge": "413 câu"
   },
   {
+    "id": "on-tap-me2009",
+    "code": "ME2009",
+    "title": "Kỹ thuật Điều khiển Tự động",
+    "subtitle": "Tài liệu ôn tập tương tác (On_tap_ME2009.html)",
+    "exam": "Mở để ôn tập & làm trắc nghiệm",
+    "file": "subjects/On_tap_ME2009.html",
+    "color": "#b45309",
+    "badge": "812 câu"
+  },
+  {
     "id": "me3001-on-tap-hk261",
     "code": "ME3001",
     "title": "HK261 — Kỹ thuật Thủy lực & Khí nén (258 Câu Trắc Ng...",
